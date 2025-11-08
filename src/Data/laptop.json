@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Chuwi GemiBook Plus Intel Celeron N150",
+    "specs": "16GB DDR5 15.6 inch FHD Laptop",
+    "price": 39500,
+    "oldPrice": 39900,
+    "save": 400,
+    "image": "https://i.ibb.co.com/qFMX5hmv/image.png"
+  },
+  {
+    "id": 2,
+    "title": "Chuwi GemiBook XPro Intel Celeron N150",
+    "specs": "12th Gen 8GB DDR5 14.1 inch FHD Laptop",
+    "price": 34500,
+    "oldPrice": 34900,
+    "save": 400,
+    "image": "https://i.ibb.co.com/qFMX5hmv/image.png"
+  },
+  {
+    "id": 3,
+    "title": "Lenovo LOQ 15 I5IAX9E Intel Core i5-12450HX",
+    "specs": "NVIDIA GeForce RTX 2050",
+    "price": 103000,
+    "oldPrice": 104600,
+    "save": 1600,
+    "image": "https://i.ibb.co.com/qFMX5hmv/image.png"
+  },
+  {
+    "id": 4,
+    "title": "ASUS Zenbook Core Ultra 7 155H",
+    "specs": "16GB RAM 1TB SSD AI Laptop",
+    "price": 155000,
+    "oldPrice": null,
+    "save": 0,
+    "image": "https://i.ibb.co.com/qFMX5hmv/image.png"
+  },
+  {
+    "id": 5,
+    "title": "ASUS Vivobook 15 X1504ZA-NJ864W",
+    "specs": "i3-1215U 12th Gen 8GB RAM 512GB SSD",
+    "price": 55900,
+    "oldPrice": 59000,
+    "save": 3100,
+    "image": "https://i.ibb.co.com/qFMX5hmv/image.png"
+  },
+  {
+    "id": 6,
+    "title": "ASUS Vivobook 15 F1504ZA-NJ1615",
+    "specs": "Core i3 12th Gen 8GB RAM 512GB SSD",
+    "price": 52400,
+    "oldPrice": 55500,
+    "save": 3100,
+    "image": "https://i.ibb.co.com/qFMX5hmv/image.png"
+  }
+]

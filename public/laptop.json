@@ -1,0 +1,97 @@
+{
+    "websiteInfo": {
+        "name": "TechZone Laptop Store",
+        "logo": "images/logo.png",
+        "contactEmail": "support@techzone.com",
+        "phone": "+8801780000000",
+        "slider1": "https://i.ibb.co.com/23ct8NTG/10001.jpg",
+        "slider3": "https://i.ibb.co.com/cKLZSvNH/image.png",
+        "slider4": "https://i.ibb.co.com/PvkrsgJB/image.png",
+        "slider2": "https://i.ibb.co.com/tTsgXxCn/image.png"
+    },
+    "categories": [
+        "Gaming",
+        "Business",
+        "Student",
+        "Ultrabook",
+        "Budget"
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "ASUS TUF Gaming F15",
+            "brand": "ASUS",
+            "category": "Gaming",
+            "price": 1250,
+            "currency": "USD",
+            "image": "https://i.ibb.co.com/3y5PD5TN/image.png",
+            "rating": 4.6,
+            "inStock": true,
+            "specs": {
+                "processor": "Intel Core i7-12700H",
+                "ram": "16GB DDR5",
+                "storage": "1TB SSD",
+                "graphics": "NVIDIA RTX 3060 6GB",
+                "display": "15.6\" FHD 144Hz",
+                "battery": "90Wh"
+            }
+        },
+        {
+            "id": 2,
+            "name": "HP Pavilion 15",
+            "brand": "HP",
+            "category": "Student",
+            "price": 699,
+            "currency": "USD",
+            "image": "https://i.ibb.co.com/h0rtnxg/image.png",
+            "rating": 4.3,
+            "inStock": true,
+            "specs": {
+                "processor": "Intel Core i5-1240P",
+                "ram": "8GB DDR4",
+                "storage": "512GB SSD",
+                "graphics": "Intel Iris Xe",
+                "display": "15.6\" FHD",
+                "battery": "41Wh"
+            }
+        },
+        {
+            "id": 3,
+            "name": "Apple MacBook Air M2",
+            "brand": "Apple",
+            "category": "Ultrabook",
+            "price": 1499,
+            "currency": "USD",
+            "image": "https://i.ibb.co.com/1F3kkX4/image.png",
+            "rating": 4.8,
+            "inStock": true,
+            "specs": {
+                "processor": "Apple M2",
+                "ram": "8GB Unified Memory",
+                "storage": "512GB SSD",
+                "graphics": "Apple GPU 8-core",
+                "display": "13.6\" Retina",
+                "battery": "18 hours"
+            }
+        },
+        {
+            "id": 4,
+            "name": "Lenovo IdeaPad 3",
+            "brand": "Lenovo",
+            "category": "Budget",
+            "price": 479,
+            "currency": "USD",
+            "image": "https://i.ibb.co.com/j93DrQFb/image.png",
+            "rating": 4.1,
+            "inStock": false,
+            "specs": {
+                "processor": "AMD Ryzen 5 5500U",
+                "ram": "8GB DDR4",
+                "storage": "256GB SSD",
+                "graphics": "AMD Radeon Vega 7",
+                "display": "15.6\" FHD",
+                "battery": "45Wh"
+            }
+        }
+    ]
+}
